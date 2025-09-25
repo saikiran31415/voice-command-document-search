@@ -209,5 +209,5 @@ Key parameters that can be adjusted:
 
 ## Authors
 
-- **Sai Kiran Chary Parvigari** - *Initial work* - [saikiran31415](https://github.com/saikiran31415)
+- **Sai Kiran Chary Parvigari** - [saikiran31415](https://github.com/saikiran31415)
 
